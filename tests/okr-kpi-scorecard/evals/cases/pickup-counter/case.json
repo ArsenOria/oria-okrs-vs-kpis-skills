@@ -1,0 +1,7 @@
+{
+  "script": "skills/okr-kpi-scorecard/scripts/build_scorecard.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-12-09",
+  "objective": {"id": "OBJ-01", "title": "Shorten the service desk wait", "start": "2026-11-01", "end": "2026-12-31"},
+  "key_results": [
+    {"id": "KR-01", "metric": "Median first response", "unit": "hours", "direction": "decrease", "baseline": 12, "target": 8, "baseline_source": "B-01, October service desk export", "target_source": "T-01, November objective note", "max_age_days": 7, "observed": {"value": 9, "date": "2026-12-08", "source": "R-01, December response report"}},
+    {"id": "KR-02", "metric": "First-contact resolution", "unit": "%", "direction": "increase", "baseline": 60, "target": 80, "baseline_source": "B-02, October close report", "target_source": "T-02, November objective note", "max_age_days": 7, "observed": {"value": 70, "date": "2026-12-08", "source": null}}
+  ],
+  "kpis": [
+    {"id": "KPI-01", "metric": "Reopened tickets", "unit": "%", "guardrail": {"min": null, "max": 5, "source": "G-01, service quality guardrail"}, "max_age_days": 7, "observed": {"value": 6, "date": "2026-12-08", "source": "R-02, reopen report"}},
+    {"id": "KPI-02", "metric": "Open backlog", "unit": "tickets", "guardrail": {"min": null, "max": 25, "source": "G-02, queue review policy"}, "max_age_days": 7, "observed": {"value": 19, "date": "2026-11-29", "source": "R-03, November backlog rollup"}}
+  ]
+}

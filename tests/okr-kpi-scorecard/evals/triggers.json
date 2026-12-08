@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Build a review slide brief for my supplied OKR and KPI readings.",
+    "Summarize observed Key Result progress and KPI guardrail status with references.",
+    "Turn these checked metrics into a Markdown scorecard for one slide."
+  ],
+  "should_not_trigger": [
+    "Audit these readings for missing sources and stale dates before building a scorecard.",
+    "Make and export a PowerPoint file from this paragraph.",
+    "Forecast next month's service levels from our KPI readings."
+  ]
+}

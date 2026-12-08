@@ -1,0 +1,11 @@
+{
+  "as_of": "2026-12-09",
+  "objective": {"id": "OBJ-02", "title": "Make pickup check-in faster", "start": "2026-11-01", "end": "2026-12-09"},
+  "key_results": [
+    {"id": "KR-03", "metric": "Self-service check-ins", "unit": "%", "direction": "increase", "baseline": 50, "target": 60, "baseline_source": "B-03, counter log", "target_source": "T-03, pickup pilot plan", "max_age_days": 0, "observed": {"value": 62.55, "date": "2026-12-09", "source": "R-04, pilot close report"}}
+  ],
+  "kpis": [
+    {"id": "KPI-03", "metric": "Counter coverage", "unit": "staff per hour", "guardrail": {"min": 2, "max": 4, "source": "G-03, operating range"}, "max_age_days": 3, "observed": {"value": 2, "date": "2026-12-06", "source": "R-05, shift log"}},
+    {"id": "KPI-04", "metric": "Basket capacity", "unit": "trays", "guardrail": {"min": 10, "max": null, "source": "G-04, stockroom note"}, "max_age_days": 7, "observed": {"value": 9, "date": "2026-12-09", "source": "R-06, capacity count"}}
+  ]
+}

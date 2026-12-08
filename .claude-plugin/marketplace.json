@@ -1,0 +1,14 @@
+{
+  "name": "oria-okrs-vs-kpis",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-okrs-vs-kpis",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Audit declared OKRs and KPIs and build a source-linked scorecard."
+    }
+  ]
+}

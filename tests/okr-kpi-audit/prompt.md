@@ -1,0 +1,1 @@
+Use the okr-kpi-audit skill on `service-desk.json`. Invoke the skill, then run its bundled Python script with one direct Bash command. Return the script stdout verbatim as the complete Markdown response.

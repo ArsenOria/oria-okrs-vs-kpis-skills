@@ -1,0 +1,63 @@
+{
+  "id": "skill-comparison",
+  "title": "OKRs vs KPIs",
+  "right_title": "Oria connector",
+  "right_kind": "documented",
+  "story": {
+    "headline": [
+      "OKRs vs KPIs"
+    ],
+    "description": "Check the evidence before reporting target progress or guardrail status.",
+    "result": {
+      "label": "Claude evidence audit",
+      "value": "2 usable · 2 unavailable",
+      "detail": "One missing source and one stale reading."
+    },
+    "draft": {
+      "label": "Supplied measurement records",
+      "headline": "December service desk review",
+      "rows": [
+        [
+          "Response time",
+          "12 to 8 hours"
+        ],
+        [
+          "Reopen limit",
+          "5% maximum"
+        ],
+        [
+          "Review date",
+          "9 December 2026"
+        ]
+      ],
+      "note": "The JSON carries separate source locators and reading dates."
+    },
+    "slide": {
+      "eyebrow": "Service desk / 9 December 2026",
+      "headline": "Response time falls to 9 hours",
+      "exhibit": {
+        "type": "summary",
+        "details": [
+          [
+            "First response time",
+            "9 h · 75% toward the 8 h target"
+          ],
+          [
+            "Reopened tickets",
+            "6% · above the 5% limit"
+          ],
+          [
+            "Unavailable",
+            "Resolution source missing · backlog stale"
+          ]
+        ]
+      },
+      "note": "Sources: response R-01 and reopen R-02. All figures are fictional."
+    },
+    "flow": [
+      "Audit the supplied readings",
+      "Build the source-linked scorecard",
+      "Export editable PowerPoint with Oria"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Which key results and KPI readings have a missing source or a stale date?",
+    "Audit the supplied OKR and KPI observation evidence before review.",
+    "Check whether these metric baselines, targets and guardrails can be evaluated."
+  ],
+  "should_not_trigger": [
+    "Build the reviewed metrics into a slide-ready scorecard.",
+    "Calculate CAGR between two revenue observations.",
+    "Suggest new OKRs from my strategy presentation."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "project": "Oria - OKRs vs KPIs Claude Skills",
+  "license": "MIT",
+  "year": 2026,
+  "holder": "Oria One Inc.",
+  "version": "0.1.0",
+  "release_date": "2026-12-09",
+  "release_summary": [
+    "Review declared Key Results and ongoing KPI measurements with source, date and freshness checks.",
+    "Build a Markdown scorecard with directional progress, guardrail status and evidence gaps.",
+    "Ship two synthetic fixtures, four exact-output evals and two live Claude Code run records."
+  ],
+  "independent": false,
+  "sources": [
+    {
+      "name": "Oria",
+      "url": "https://www.oria.one/",
+      "role": "Published Oria branding and product identity."
+    },
+    {
+      "name": "Oria connection FAQ",
+      "url": "https://www.oria.one/docs/connect/faq",
+      "role": "PowerPoint desktop and web behavior, and editable exports from Claude and ChatGPT connectors."
+    },
+    {
+      "name": "Oria billing and usage",
+      "url": "https://www.oria.one/docs/billing/overview",
+      "role": "Plan and usage details for the separate product."
+    },
+    {
+      "name": "Oria support",
+      "url": "https://www.oria.one/docs/help/contact",
+      "role": "Published contact address for the maintainers."
+    },
+    {
+      "name": "Oria product overview",
+      "url": "https://www.oria.one/docs/what-oria-does",
+      "role": "Workflow for slide design, preview, and export through the hosted product."
+    },
+    {
+      "name": "Claude Code plugin marketplaces",
+      "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "role": "Marketplace and plugin manifest format."
+    },
+    {
+      "name": "Oria pricing",
+      "url": "https://www.oria.one/pricing",
+      "role": "Published plan prices and token allocations."
+    },
+    {
+      "name": "Google's OKR Playbook",
+      "url": "https://www.whatmatters.com/resources/google-okr-playbook",
+      "role": "Measurable outcomes and evidence for key results."
+    },
+    {
+      "name": "GOV.UK Service Manual: How to set performance metrics for your service",
+      "url": "https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service",
+      "role": "Ongoing measurement, baselines, targets and reporting context."
+    }
+  ],
+  "security": {
+    "mode": "email",
+    "address": "support@oria.one"
+  },
+  "python_unittest": true
+}

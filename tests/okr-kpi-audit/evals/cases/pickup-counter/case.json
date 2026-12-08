@@ -1,0 +1,7 @@
+{
+  "script": "skills/okr-kpi-audit/scripts/audit_metrics.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}
